@@ -1,52 +1,69 @@
-# BMI Calculator Project
+# 🧮 BMI Calculator
 
-This project is a simple BMI (Body Mass Index) calculator implemented using HTML, CSS, and JavaScript. It allows users to input their height and weight, and then calculates and displays their BMI along with a corresponding category.
+A clean, responsive Body Mass Index (BMI) calculator built with vanilla HTML, CSS, and JavaScript. Enter your height and weight, and instantly get your BMI value along with your health category.
 
-## Table of Contents
-- [Demo](#demo)
-- [Features](#features)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
+## 🔗 Live Demo
+> Open `index.html` in any browser — no installation needed.
 
 ---
 
-## Demo
-![Screenshot (205)](https://github.com/Upendra2003/Web-Development-Projects/assets/96371563/1ac650ba-7c5f-4275-afb7-14bfbd305165)
+## ✨ Features
 
+- Accepts height (in cm) and weight (in kg) as input
+- Instantly calculates BMI on button click
+- Displays result with corresponding health category:
+  - **Underweight** — BMI less than 18.5
+  - **Normal weight** — BMI 18.5 to 24.9
+  - **Overweight** — BMI 25 to 29.9
+  - **Obese** — BMI 30 and above
+- Simple, intuitive UI with clean styling
+- Fully responsive — works on mobile and desktop
 
-
-## Features
-
-- Calculate BMI based on user's input of height and weight.
-- Display the BMI value and corresponding category (e.g., Underweight, Normal weight, Overweight, etc.).
-- Simple and intuitive user interface.
-
-## Getting Started
-
-### Prerequisites
-
-- A modern web browser (Chrome, Firefox, Safari, Edge, etc.)
-
-### Installation
-
-1. Clone the repository or download the ZIP file.
-
-```bash
-git clone https://github.com/Prodigy-InfoTech/Web-Development-Projects.git
-```
-
-2. Open the project folder.
-
-```bash
-cd BMI Calculator
-```
-
-3. Run `index.html` in your preferred web browser.
-
-## Usage
-
-1. Open the `index.html` file.
-2. Input your height (in meters) and weight (in kilograms).
-3. Click on the "Calculate BMI" button.
-4. Your BMI value and category will be displayed.
 ---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose                               |
+|            |                                       |
+| HTML.      | Page structure and form inputs        |
+| CSS        | Styling and responsive layout         |
+| JavaScript | BMI calculation logic and DOM updates |
+
+---
+
+## 📁 Project Structure
+
+```
+BMI/
+├── index.html     # Main HTML file with form structure
+├── style.css      # Styling and layout
+├── script.js      # BMI calculation logic
+└── readme.md      # Project documentation
+```
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Yashika41/BMI.git
+   ```
+2. Open the project folder
+3. Launch `index.html` in your browser
+
+---
+
+## 📐 BMI Formula
+
+```
+BMI = weight (kg) / (height (m))²
+```
+
+---
+
+## 👩‍💻 Developer
+
+**Yashika Sharma**
+- GitHub: [@Yashika41](https://github.com/Yashika41)
+- LinkedIn: [yashika-sharma-213775223](https://linkedin.com/in/yashika-sharma-213775223)
