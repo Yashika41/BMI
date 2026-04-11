@@ -23,10 +23,9 @@ A clean, responsive Body Mass Index (BMI) calculator built with vanilla HTML, CS
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose                               |
-|            |                                       |
-| HTML.      | Page structure and form inputs        |
-| CSS        | Styling and responsive layout         |
+| Technology | Purpose |                                    
+| HTML | Page structure and form inputs |
+| CSS | Styling and responsive layout |
 | JavaScript | BMI calculation logic and DOM updates |
 
 ---
